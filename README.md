@@ -32,6 +32,24 @@
 <tr>
 <td width="50%" valign="top">
 
+### [ForkSuite Restaurant Platform](https://github.com/MokabbirMisho/forksuite-restaurant-platform)
+
+A reusable, bilingual restaurant ordering and management platform with independent customer and restaurant administration applications.
+
+Includes online ordering, menu management, secure authentication, a shared REST API and automated test, lint and build checks using GitHub Actions.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**[Source Code →](https://github.com/MokabbirMisho/forksuite-restaurant-platform)**
+
+</td>
+<td width="50%" valign="top">
+
 ### [FoodHub](https://github.com/MokabbirMisho/foodhub)
 
 A full-stack food delivery platform connecting customers, restaurants, delivery riders and administrators.
@@ -47,6 +65,9 @@ Features include real-time order tracking, role-based access, REST APIs and sepa
 **[Live Application →](https://foodhub-phi-wine.vercel.app)**
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### [NexaMobiles](https://github.com/MokabbirMisho/nexamobiles)
@@ -64,9 +85,6 @@ Includes product management, authentication, payment integration and cloud-based
 **[Source Code →](https://github.com/MokabbirMisho/nexamobiles)**
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 ### [AI Ticket Manager](https://github.com/MokabbirMisho/ai-ticket-manager)
@@ -83,22 +101,11 @@ Includes session-based authentication, role-based access, PostgreSQL and dashboa
 **[Source Code →](https://github.com/MokabbirMisho/ai-ticket-manager)**
 
 </td>
-<td width="50%" valign="top">
-
-### [Personal Portfolio](https://github.com/MokabbirMisho/mokabbir-portfolio)
-
-A personal portfolio showcasing my professional experience, technical skills, education and engineering projects.
-
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**[Visit Portfolio →](https://mokabbir-portfolio.vercel.app/)**
-
-</td>
 </tr>
 </table>
+
+---
+
 
 ---
 
